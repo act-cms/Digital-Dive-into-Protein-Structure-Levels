@@ -13,12 +13,12 @@ level), and time required.
 Provide a brief overview of the structure of your module or lesson as an
 enumerated list below:
 
-1. Title of first lesson in module
-    * Directory: `01_first-lesson`
-    * Description: Extremely brief description of lesson content
-    * Time: 2-3 hours
-2. Title of second lesson in module (if present)
-    * Directory: `02_second-lesson`
-    * Description: Extremely brief description of lesson content
-    * Time: 2-3 hours
+1. Lesson 0: Introduction to Jupyter and Python
+    * Directory: `Lesson_0_Introduction_to_Jupyter_and_Python`
+    * Description: 
+    * Time: 
+2. Lesson 1: Primary Protein Structure
+    * Directory: `Lesson_1_Primary_Protein_Structure`
+    * Description: 
+    * Time: 
 
